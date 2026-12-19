@@ -2,7 +2,7 @@
 
 **State-Conditional Rubric Compliance for Agent Trajectory Auditing**
 
-We will release the code and data in this repository when the paper is published.
+**We will release the C-Bench dataset soon.**
 
 ## What does C-Bench test?
 
